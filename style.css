@@ -1,0 +1,51 @@
+		*{
+ margin : 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+body {
+    margin: 20px;
+    background-color: LightGoldenrodYellow;
+    font-family: serif;
+
+h1{
+	color: #630969;
+	font-size: 10pt;
+	font-family: serif;
+	
+}
+
+.title {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 20px;
+}
+
+
+
+p {color: #495029;
+	background-color:# ;
+	text-align: ; 
+	max-width: 500px;   
+  margin: 0 auto; 
+
+  padding: 50px;
+  line-height: 1.5;
+  font-size: 11.5pt;
+  font-family: cursive;}
+
+.d{text-align:right; 
+
+}
+
+audio {
+  display: block;
+  width: 200px;      
+  max-width: 90%;
+  margin: 20px auto; 
+
+}
+@media screen and (max-width: 704px) {
+
+}
